@@ -20,7 +20,6 @@ dist/
 /static/
 /digital_contents/
 # Environments
-.env
 .venv
 env/
 venv/
@@ -30,3 +29,4 @@ venv.bak/
 
 # Exported results file
 django-queries-results.html
+config.bat
